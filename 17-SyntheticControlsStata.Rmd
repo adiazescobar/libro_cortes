@@ -9,7 +9,7 @@
 **Lecturas centrales**
 
 - [Bernal y Peña — capítulo 6 (PDF)](lecturas/bernal-pena/capitulo-06.pdf)
-- [Cunningham — capítulo 10: Synthetic Control](https://mixtape.scunning.com/10-synthetic_control)
+- [Cunningham — capítulo 10: Synthetic Control](https://mixtape-1ed.netlify.app/10-synthetic_control)
 - [Abadie, Diamond y Hainmueller (2010) — artículo original (PDF)](https://economics.mit.edu/sites/default/files/publications/Synthetic%20Control%20Methods.pdf)
 :::
 

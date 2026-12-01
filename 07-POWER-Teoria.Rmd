@@ -12,7 +12,7 @@ La ruta de aula tiene 19 momentos: pregunta causal; motivación; notación; supu
 **Lecturas centrales**
 
 - [Bernal y Peña — capítulo 4 (PDF)](https://www.dropbox.com/s/vxpgxt22pvphwx3/Capitulo%204%20Bernal%20y%20Pe%C3%B1a.pdf?dl=1)
-- [Cunningham — capítulo 4: Potential Outcomes](https://mixtape.scunning.com/04-potential_outcomes)
+- [Cunningham — capítulo 4: Potential Outcomes](https://mixtape-1ed.netlify.app/04-potential_outcomes)
 :::
 
 :::: {.box-intuicion}
